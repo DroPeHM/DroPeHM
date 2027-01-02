@@ -95,6 +95,8 @@ Me chamo Pedro Rodrigues, tenho 18 anos e moro em Mogi das Cruzes - SP. Atualmen
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg"  
 />
+<br/>
+<br/>
 <h3 align="left">My Frameworks ~</h3>
 <img
     align="left"
@@ -107,8 +109,6 @@ Me chamo Pedro Rodrigues, tenho 18 anos e moro em Mogi das Cruzes - SP. Atualmen
 <br/>
 <br/>
 <h3 align="left">GitHub Stats</h3>
-<br/>
-<br/>
 <p>
   <img 
     align="left" 
