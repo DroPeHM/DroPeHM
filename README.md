@@ -106,9 +106,9 @@ Me chamo Pedro Rodrigues, tenho 18 anos e moro em Mogi das Cruzes - SP. Atualmen
 />
 <br/>
 <br/>
-
 <h3 align="left">GitHub Stats</h3>
-
+<br/>
+<br/>
 <p>
   <img 
     align="left" 
